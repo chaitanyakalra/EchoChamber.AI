@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EchoChamber.AI — Key Papers</title>
+  <style>
+    /* YouTube-themed styling */
+    :root{
+      --yt-red:#FF0000;
+      --bg:#0F0F10;
+      --card:#1E1E1F;
+      --muted:#bdbdbd;
+      --accent:#282828;
+      --glass: rgba(255,255,255,0.03);
+      --maxw:1100px;
+      --mono: "Helvetica Neue", Arial, sans-serif;
+    }
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#050506 0%,#0b0b0c 100%);font-family:var(--mono);color:#fff}
+    .container{max-width:var(--maxw);margin:28px auto;padding:22px;}
+    .header{display:flex;gap:16px;align-items:center}
+    .yt-badge{display:flex;align-items:center;gap:10px;background:var(--yt-red);padding:10px 14px;border-radius:8px;box-shadow:0 6px 18px rgba(255,0,0,0.12);cursor:default}
+    .yt-play{width:28px;height:20px;display:inline-block}
+    .title{font-size:20px;font-weight:700;letter-spacing:0.2px}
+    .subtitle{color:var(--muted);font-size:13px;margin-top:4px}
+
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border:1px solid rgba(255,255,255,0.03); margin-top:18px;border-radius:12px;overflow:hidden}
+    .card .card-head{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid rgba(255,255,255,0.03)}
+    .card .card-head h2{margin:0;font-size:16px}
+    .card .card-head p{margin:0;color:var(--muted);font-size:13px}
+
+    /* Table */
+    .papers-table{width:100%;border-collapse:collapse;font-size:14px}
+    .papers-table thead th{background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.0));text-align:left;padding:14px 18px;color:var(--muted);font-weight:600;font-size:13px;position:sticky;top:0;backdrop-filter: blur(3px)}
+    .papers-table tbody tr{border-bottom:1px solid rgba(255,255,255,0.03)}
+    .papers-table td{padding:14px 18px;vertical-align:top}
+    .paper-title{font-weight:700;color:#fff}
+    .paper-meta{color:var(--muted);font-size:12px;margin-top:6px}
+    .paper-learn{color:#e6e6e6;font-size:13px;margin-top:8px}
+    .cite{display:block;color:var(--muted);font-size:12px;margin-top:10px}
+    .tag{display:inline-block;background:rgba(255,255,255,0.03);padding:6px 8px;border-radius:6px;margin-right:6px;font-size:12px;color:var(--muted)}
+    .footer{margin-top:18px;color:var(--muted);font-size:13px}
+
+    /* responsive */
+    @media (max-width:800px){
+      .papers-table td{padding:10px}
+      .title{font-size:16px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="yt-badge" aria-hidden="true">
+        <!-- Play icon -->
+        <svg class="yt-play" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M23 12C23 7.03 18.97 3 14 3H10C5.03 3 1 7.03 1 12C1 16.97 5.03 21 10 21H14C18.97 21 23 16.97 23 12Z" fill="#fff" fill-opacity="0.06"/>
+          <path d="M10 8.5L16.5 12L10 15.5V8.5Z" fill="#fff"/>
+        </svg>
+        <div>
+          <div class="title">EchoChamber.AI — Key Papers</div>
+          <div class="subtitle">Curated, web-sourced summaries and project takeaways — YouTube-styled reference board</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" role="region" aria-label="Key papers table">
+      <div class="card-head">
+        <!-- <h2>Selected publications (paper · year · key findings · what we learn)</h2>
+        <p>Click the paper titles in your final page to link back to the original sources (citations shown below each row).</p> -->
+      </div>
+
+      <div style="overflow:auto">
+        <table class="papers-table" role="table" aria-label="Papers">
+          <thead>
+            <tr>
+              <th style="width:34%">Paper</th>
+              <th style="width:12%">Year</th>
+              <th style="width:28%">Key findings</th>
+              <th style="width:26%">What it offers EchoChamber.AI</th>
+            </tr>
+          </thead>
+          <tbody>
+
+            <tr>
+              <td>
+                <div class="paper-title">M. Cinelli et al., “The Echo Chamber Effect on Social Media”.</div>
+                <div class="paper-meta">PNAS — cross-platform comparative study</div>
+              </td>
+              <td>2021</td>
+              <td class="paper-learn">
+                Demonstrates how platform affordances and feed/interaction paradigms (e.g., algorithmic ranking, follower structure) shape exposure to diverse perspectives and the emergence of echo chambers.
+                <div class="cite">:contentReference[oaicite:0]{index=0}</div>
+              </td>
+              <td class="paper-learn">
+                Use as theoretical foundation: combine content + network signals; motivates platform-comparative features and why measuring both exposure and interaction matters.
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="paper-title">Manoel Horta Ribeiro et al., “Auditing Radicalization Pathways on YouTube”.</div>
+                <div class="paper-meta">FAT* / ACM (conference) and arXiv — large-scale YouTube audit</div>
+              </td>
+              <td>2020</td>
+              <td class="paper-learn">
+                Large-scale analysis of recommendation graphs and user migration across channel types (processed ≈72M comments). Shows how recommendation flows can correlate with exposure to radical content.
+                <div class="cite">:contentReference[oaicite:1]{index=1}</div>
+              </td>
+              <td class="paper-learn">
+                Methodological blueprint: sampling channels by ideology, reconstructing consumption paths, and combining comment-level signals with recommendation graph analysis for auditing YouTube.
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="paper-title">Politics on YouTube: Detecting Online Group Polarization</div>
+                <div class="paper-meta">SAGE — per-video comment polarization operationalization</div>
+              </td>
+              <td>2024</td>
+              <td class="paper-learn">
+                Operationalizes group-level polarization on video platforms using ~180k comments; links engagement and polarization (highly engaging videos often more polarizing).
+                <div class="cite">:contentReference[oaicite:2]{index=2}</div>
+              </td>
+              <td class="paper-learn">
+                Directly useful for per-video polarization metrics and evaluation strategies (builds the idea of per-video EchoScore components).
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="paper-title">Understanding Political Polarization Based on User Activity</div>
+                <div class="paper-meta">SAGE — activity-derived polarization model</div>
+              </td>
+              <td>2022</td>
+              <td class="paper-learn">
+                Proposes behavioral features (coverage, duration, enthusiasm) derived from user activity to quantify polarization; validated on a multi-million comment YouTube corpus.
+                <div class="cite">:contentReference[oaicite:3]{index=3}</div>
+              </td>
+              <td class="paper-learn">
+                Guides activity-based signals in EchoScore (e.g., user coverage across ideologies, persistence on topics) and supports user-level polarization measures.
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="paper-title">EZ-STANCE: A Large Dataset for English Zero-Shot Stance Detection — Zhao & Caragea.</div>
+                <div class="paper-meta">ACL Long — large ZSSD dataset</div>
+              </td>
+              <td>2024</td>
+              <td class="paper-learn">
+                Presents EZ-STANCE (≈47k text–target pairs) and evaluates zero-shot generalization; documents trade-offs between zero-shot NLI baselines and fine-tuned models.
+                <div class="cite</div>
+              </td>
+              <td class="paper-learn">
+                Practical guide to pick stance pipelines: use EZ-STANCE as a zero-shot baseline or for transfer evaluation; informs whether to fine-tune on domain data vs. rely on NLI/LLM prompting.
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="paper-title">Surveys / Reviews on Zero-Shot & Cross-Target Stance Detection</div>
+                <div class="paper-meta">Multiple survey/review sources (2023–2025)</div>
+              </td>
+              <td>2023–2025</td>
+              <td class="paper-learn">
+                Reviews compare supervised, NLI-based zero-shot, and LLM prompting approaches; highlight that LLM prompts and knowledge-injected methods improve cross-target generalization, while NLI is efficient for baselines.
+                <div class="cite">:contentReference[oaicite:6]{index=6}</div>
+              </td>
+              <td class="paper-learn">
+                Use survey recommendations to design a staged stance strategy: start with NLI/zero-shot baselines, add prompt-based LLM extraction, then fine-tune when annotated Hinglish/YouTube data is available.
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="paper-title">SemEval-2020 Task 9 — Sentiment Analysis of Code-Mixed Tweets (Patwa et al.)</div>
+                <div class="paper-meta">SemEval / ACL Anthology — Hinglish dataset & systems</div>
+              </td>
+              <td>2020</td>
+              <td class="paper-learn">
+                Releases Hinglish corpora (≈20k examples), shows BERT-like and ensemble systems perform best; details preprocessing (word-level language ID, transliteration) and evaluation protocols.
+                <div class="cite">:contentReference[oaicite:7]{index=7}</div>
+              </td>
+              <td class="paper-learn">
+                Adopt recommended preprocessing (transliteration, tokenization, language tags) and consider Hinglish-specific fine-tuning or augmentation for stance/emotion models.
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="paper-title">Memotion / Hinglish Meme & Emotion Datasets (Memotion 3)</div>
+                <div class="paper-meta">CEUR / DeFactify workshop — code-mixed meme datasets</div>
+              </td>
+              <td>2022–2023</td>
+              <td class="paper-learn">
+                Releases Hinglish meme datasets (text + image) with sentiment/emotion labels; emphasizes multimodal cues in emotion/polarity detection.
+                <div class="cite">:contentReference[oaicite:8]{index=8}</div>
+              </td>
+              <td class="paper-learn">
+                Useful testbed for emotion detection and for evaluating multimodal or text-only pipelines on Hinglish social content (memes ► comments analogies).
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="paper-title">Perspective API — Google / Jigsaw (developer docs & research)</div>
+                <div class="paper-meta">Tool / API for toxicity scoring</div>
+              </td>
+              <td>Ongoing (API docs)</td>
+              <td class="paper-learn">
+                Provides ready-made toxicity scores (toxicity, severe toxicity, identity attack, etc.) with multilingual support and established integration patterns for moderation.
+                <div class="cite">:contentReference[oaicite:9]{index=9}</div>
+              </td>
+              <td class="paper-learn">
+                Practical for adding abuse-level signals to EchoScore; use as a high-quality external toxicity signal or as a benchmark for open-source alternatives.
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="paper-title">Detoxify / DetoxLLM / Toxicity & Detoxification literature</div>
+                <div class="paper-meta">Open-source tools & recent detox research (2022–2024+)</div>
+              </td>
+              <td>2022–2025</td>
+              <td class="paper-learn">
+                Collections of open-source toxicity detectors (Detoxify) and newer detoxification frameworks (DetoxLLM) offer offline scoring and text-detox pipelines—useful where API use is restricted.
+                <div class="cite">:contentReference[oaicite:10]{index=10}</div>
+              </td>
+              <td class="paper-learn">
+                Provide open-source fallbacks and research on detoxification strategies for both detection and mitigation (important for ethical filtering and analysis).
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="paper-title">Muñoz et al., “Quantifying Polarization in Online Political Discourse”</div>
+                <div class="paper-meta">EPJ Data Science — modularity / assortativity / KL-based metrics</div>
+              </td>
+              <td>2024</td>
+              <td class="paper-learn">
+                Evaluates modularity, assortativity, and KL-divergence metrics for polarization measurement on interaction graphs (Twitter dataset across election cycles); proposes an adapted algorithm validated on real data.
+                <div class="cite">:contentReference[oaicite:11]{index=11}</div>
+              </td>
+              <td class="paper-learn">
+                Use these established network metrics as core EchoScore components (modularity & assortativity for community strength; KL-based divergences for lexical/content divergence).
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="paper-title">Carnegie Mellon large-scale YouTube lexical study — (Wired summary)</div>
+                <div class="paper-meta">CMU analysis reported in Wired — lexical divergence between left/right</div>
+              </td>
+              <td>2020</td>
+              <td class="paper-learn">
+                Analysis of ≈86.6M YouTube comments finds systematic lexical differences between left and right commenters — supports the “different political vocabularies” hypothesis.
+                <div class="cite">:contentReference[oaicite:12]{index=12}</div>
+              </td>
+              <td class="paper-learn">
+                Justifies exploring lexical divergence features and translation-style / alignment methods to detect group-specific vocabularies in comment clusters.
+              </td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div>
+
+      <div style="padding:18px;border-top:1px solid rgba(255,255,255,0.03);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px">
+        <div class="footer">
+          <span class="tag">YouTube theme</span>
+          <span class="tag">Multilingual</span>
+          <span class="tag">Stance • Toxicity • Network</span>
+        </div>
+        <div style="color:var(--muted);font-size:13px">Sources: web-sourced (citations inline).</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

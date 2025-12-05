@@ -1,0 +1,4 @@
+uvicorn server:app --reload --port 8000
+
+
+cd backend && npm start
